@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 태재대학교 학위복 공모전</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+      padding: 40px 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.05rem;
+      color: #666;
+    }
+
+    /* 작품 목록 그리드 레이아웃 */
+    .gallery {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    /* 작품 카드 스타일 */
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    .card-img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      background-color: #eee;
+    }
+
+    .card-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+      justify-content: space-between;
+    }
+
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .card-author {
+      font-size: 0.95rem;
+      color: #777;
+      margin-bottom: 15px;
+    }
+
+    /* 설명서 PDF 버튼 */
+    .pdf-btn {
+      display: inline-block;
+      text-align: center;
+      background-color: #0056b3;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 0;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: background-color 0.2s ease;
+    }
+
+    .pdf-btn:hover {
+      background-color: #003d80;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>2026 태재대학교 학위복 공모전</h1>
+    <p>학생들의 출품작을 확인하고 작품 설명서를 참고해 보세요.</p>
+  </header>
+
+  <main class="gallery">
+
+    <!-- 작품 카드 1 -->
+    <div class="card">
+      <img src="images/entry1.jpg" alt="작품 1 이미지" class="card-img">
+      <div class="card-body">
+        <div>
+          <h2 class="card-title">작품명 1</h2>
+          <p class="card-author">출품자: 홍길동</p>
+        </div>
+        <!-- target="_blank"를 넣어 새 창에서 PDF가 열리도록 설정 -->
+        <a href="pdfs/entry1_desc.pdf" target="_blank" class="pdf-btn">설명서 보기 (PDF)</a>
+      </div>
+    </div>
+
+    <!-- 작품 카드 2 -->
+    <div class="card">
+      <img src="images/entry2.jpg" alt="작품 2 이미지" class="card-img">
+      <div class="card-body">
+        <div>
+          <h2 class="card-title">작품명 2</h2>
+          <p class="card-author">출품자: 김태재</p>
+        </div>
+        <a href="pdfs/entry2_desc.pdf" target="_blank" class="pdf-btn">설명서 보기 (PDF)</a>
+      </div>
+    </div>
+
+
+  </main>
+
+</body>
+</html>
